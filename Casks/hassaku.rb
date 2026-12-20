@@ -5,8 +5,8 @@
 # scripts/release.sh is attached to the tap repo's own release `v<version>`, and `url` points there.
 # At release time update version / sha256 (release.sh prints the DMG's SHA-256).
 cask "hassaku" do
-  version "0.1.0"
-  sha256 "44dc0b19ea518a8015c790e91470ecb77ec746cd3f1ec8ce607431e7ef5bd0b7"
+  version "0.2.0"
+  sha256 "edb5e4ecb545935fa01765c94270f8467c58f62637d705783c5bae75b4e1daa8"
 
   url "https://github.com/idonuntius/homebrew-hassaku/releases/download/v#{version}/Hassaku-#{version}.dmg"
   name "Hassaku"
